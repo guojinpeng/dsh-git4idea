@@ -43,7 +43,11 @@
     "cordis.patch.yml",
     "dsh.plugin.json",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
+    "docs/preview.en.svg",
+    "docs/preview.zh.svg"
   ],
   "scripts": {
     "test": "node --test tests/smoke.mjs tests/api.test.mjs tests/graph.test.mjs tests/repos.test.mjs tests/account.test.mjs",

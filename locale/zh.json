@@ -1,7 +1,8 @@
 {
   "meta": {
     "title": "Git 工具窗口",
-    "description": "会话标签行中的 IDE 风格 Git 工具窗口:分支树、提交图谱、变更与提交、提交详情、差异视图、控制台和工作树。"
+    "description": "会话标签行中的 IDE 风格 Git 工具窗口:分支树、提交图谱、变更与提交、提交详情、差异视图、控制台和工作树。",
+    "detail": "docs/DETAIL.zh.md"
   },
   "messages": {
     "title": "Git",

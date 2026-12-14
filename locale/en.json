@@ -1,7 +1,8 @@
 {
   "meta": {
     "title": "Git Tool Window",
-    "description": "An IDE-style Git tool window in the conversation tab row: branch tree, commit graph, changes and commits, commit details, diffs, console, and worktrees."
+    "description": "An IDE-style Git tool window in the conversation tab row: branch tree, commit graph, changes and commits, commit details, diffs, console, and worktrees.",
+    "detail": "docs/DETAIL.md"
   },
   "messages": {
     "title": "Git",

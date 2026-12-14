@@ -1,0 +1,1 @@
+![Git tool window: branch tree, commit graph and commit details](preview.en.svg)
